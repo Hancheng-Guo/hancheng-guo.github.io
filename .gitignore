@@ -8,3 +8,4 @@ __pycache__/
 /pages/tmp*
 /pages/projects/tmp*
 /assets/data/tmp*
+/assets/sources/*
