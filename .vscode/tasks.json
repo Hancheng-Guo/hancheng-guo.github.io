@@ -1,0 +1,54 @@
+{
+    "version": "2.0.0",
+    "options": {
+        "cwd": "${workspaceFolder}"
+    },
+    "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+    },
+    "problemMatcher": [],
+    "tasks": [
+        {
+            "label": "Portfolio: Validate",
+            "icon": { "id": "check" },
+            "type": "process",
+            "command": "${command:python.interpreterPath}",
+            "args": ["portfolio.py", "validate"]
+        },
+        {
+            "label": "Portfolio: Build",
+            "icon": { "id": "tools" },
+            "type": "process",
+            "command": "${command:python.interpreterPath}",
+            "args": ["portfolio.py", "build"],
+            "group": "build"
+        },
+        {
+            "label": "Portfolio: Preview",
+            "icon": { "id": "preview" },
+            "type": "process",
+            "command": "${command:python.interpreterPath}",
+            "args": [
+                "-c",
+                "import runpy, sys; port = next(iter(sys.argv[1:]), '').strip() or '8080'; sys.argv = ['portfolio.py', 'preview', '--port', port]; runpy.run_path('portfolio.py', run_name='__main__')",
+                "${input:portfolioPreviewPort}"
+            ]
+        },
+        {
+            "label": "Portfolio: Clean",
+            "icon": { "id": "trash" },
+            "type": "process",
+            "command": "${command:python.interpreterPath}",
+            "args": ["portfolio.py", "clean"]
+        }
+    ],
+    "inputs": [
+        {
+            "id": "portfolioPreviewPort",
+            "type": "promptString",
+            "description": "预览端口（留空使用 8080）"
+        }
+    ]
+}

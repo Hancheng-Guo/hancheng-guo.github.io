@@ -1,5 +1,7 @@
 __pycache__/
-.vscode
+/.vscode/*
+!/.vscode/settings.json
+!/.vscode/tasks.json
 
 # Atomic build intermediates (left behind only if a write is interrupted)
 /tmp*
