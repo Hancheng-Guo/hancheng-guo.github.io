@@ -26,8 +26,8 @@
       "en": "My research interests include Robot Learning, Reinforcement Learning, and Legged Robotics, with a focus on learning-based locomotion and decision-making for robust, autonomous behavior in complex environments. My previous research focused on wireless sensing."
     },
     "email": "hc.guo.tect@gmail.com",
-    "avatar": "assets/images/Avatar.jpg",
-    "hero_background": "assets/images/Portfolio-01-3.png"
+    "avatar": "assets/images/avatar.png",
+    "hero_background": "assets/images/background.png"
   },
   "education": [
     {
@@ -132,22 +132,7 @@
       "en": "assets/documents/CVTest.pdf"
     }
   },
-  "timeline": [
-    {
-      "date": {
-        "start": "2024-05",
-        "end": "2024-05"
-      },
-      "title": {
-        "zh": "开源 SliverWolf 桌面四足",
-        "en": "Open Source SliverWolf Desktop Quadruped"
-      },
-      "description": {
-        "zh": "发布具备语音控制与机械臂协同作业能力的桌面级串联四足机器人 SliverWolf。",
-        "en": "Released SliverWolf, a desktop serial quadruped with voice control and robotic-arm collaboration."
-      }
-    }
-  ],
+  "timeline": [],
   "techStack": [
     {
       "title": {
@@ -224,8 +209,7 @@
     "homeFields": [
       "profile",
       "projects",
-      "publications",
-      "timeline"
+      "publications"
     ],
     "cvFields": [
       "profile",

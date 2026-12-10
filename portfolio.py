@@ -22,7 +22,8 @@ portfolio = Portfolio(
 
 # Page sections are configured here. Profile is always present first; the
 # remaining entries choose both what is shown and its order on each page.
-portfolio.set_home_field(("projects", "publications", "timeline"))
+# portfolio.set_home_field(("projects", "publications", "timeline"))
+portfolio.set_home_field(("projects", "publications"))
 # portfolio.set_cv_field(("education", "work experience", "publications", "tech stack", "awards and scholarships"))
 portfolio.set_cv_field(("education", "publications", "tech stack", "awards and scholarships"))
 
@@ -46,8 +47,8 @@ portfolio.set_profile(
             "My previous research focused on wireless sensing."
         ),
     ),
-    avatar="assets/images/Avatar.jpg",
-    hero_background="assets/images/Portfolio-01-3.png",
+    avatar="assets/images/avatar.png",
+    hero_background="assets/images/background.png",
     email="hc.guo.tect@gmail.com",
 )
 
@@ -501,17 +502,17 @@ portfolio.add_publication(
 
 # region Timeline
 
-portfolio.add_timeline_event(
-    date="2024-05",
-    title=dict(
-        zh="开源 SliverWolf 桌面四足",
-        en="Open Source SliverWolf Desktop Quadruped",
-    ),
-    description=dict(
-        zh="发布具备语音控制与机械臂协同作业能力的桌面级串联四足机器人 SliverWolf。",
-        en="Released SliverWolf, a desktop serial quadruped with voice control and robotic-arm collaboration.",
-    ),
-)
+# portfolio.add_timeline_event(
+#     date="2024-05",
+#     title=dict(
+#         zh="开源 SliverWolf 桌面四足",
+#         en="Open Source SliverWolf Desktop Quadruped",
+#     ),
+#     description=dict(
+#         zh="发布具备语音控制与机械臂协同作业能力的桌面级串联四足机器人 SliverWolf。",
+#         en="Released SliverWolf, a desktop serial quadruped with voice control and robotic-arm collaboration.",
+#     ),
+# )
 
 # endregion
 
