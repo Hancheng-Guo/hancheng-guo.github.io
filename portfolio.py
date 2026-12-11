@@ -47,7 +47,7 @@ portfolio.set_profile(
             "My previous research focused on wireless sensing."
         ),
     ),
-    avatar="assets/images/avatar.png",
+    avatar="assets/images/avatar.jpg",
     hero_background="assets/images/background.png",
     email="hc.guo.tect@gmail.com",
 )
